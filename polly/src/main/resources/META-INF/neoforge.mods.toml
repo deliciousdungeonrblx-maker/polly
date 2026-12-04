@@ -1,0 +1,34 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "${mod_id}"
+version = "${mod_version}"
+displayName = "Polly"
+authors = "MeshiCraft SMP"
+description = '''
+Turns chat into retro robot text-to-speech through Simple Voice Chat.
+Server side only, players just need Simple Voice Chat to hear it.
+'''
+
+[[dependencies.${mod_id}]]
+modId = "neoforge"
+type = "required"
+versionRange = "${neoforge_dependency}"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "minecraft"
+type = "required"
+versionRange = "[${minecraft_version}]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "voicechat_api"
+type = "required"
+versionRange = "[${voicechat_api_version},)"
+ordering = "AFTER"
+side = "SERVER"
